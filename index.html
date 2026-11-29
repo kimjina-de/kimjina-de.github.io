@@ -181,7 +181,7 @@
     /* ── Research Interests ── */
     .interest-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 1.2rem;
       margin-top: 0.5rem;
     }
@@ -204,6 +204,10 @@
       line-height: 1.6;
     }
 
+    .ri-list { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; max-width: 700px; }
+    .ri-list li { font-family: var(--serif); font-size: 1.08rem; line-height: 1.7; color: var(--ink-soft); padding-left: 1.1rem; position: relative; }
+    .ri-list li::before { content: '–'; position: absolute; left: 0; color: var(--ink-faint); }
+    .ri-head { color: var(--accent); }
     /* Research narrative */
     .research-narrative {
       font-family: var(--serif);
@@ -437,7 +441,9 @@
       .hero-inner { grid-template-columns: 1fr; }
       .photo-wrap { width: 130px; height: 160px; }
       nav { padding: 0 1rem; }
-      .nav-links { gap: 1rem; }
+      .nav-links { gap: 0.9rem; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+      .nav-links a { font-size: 0.72rem; letter-spacing: 0.03em; white-space: nowrap; }
+      .skill-row { flex-direction: column; gap: 0.4rem; }
       .container { padding: 0 1.2rem; }
       section { padding: 3rem 0; }
     }
@@ -459,9 +465,10 @@
 <!-- Navigation -->
 <nav>
 <ul class="nav-links">
+    <li><a href="#research">Research</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
     <li><a href="#publications">Publications</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
   </ul>
 </nav>
@@ -471,8 +478,9 @@
   <div class="container">
     <div class="hero-inner">
       <div>
-        <p class="hero-title fade fade-1">Biomedical ML · Data Science · Penn Bioengineering MS</p>
+        <p class="hero-title fade fade-1">Spatial Omics · Tumor Microenvironment · Computational Biology</p>
         <h1 class="hero-name fade fade-2">Jina Kim</h1>
+        <p class="hero-bio fade fade-3">Researcher in the Kai Tan Lab at the Children&rsquo;s Hospital of Philadelphia and the University of Pennsylvania, developing computational methods for spatial omics.</p>
       </div>
       <div>
         <div class="photo-wrap">
@@ -483,14 +491,16 @@
   </div>
 </section>
 
-
-
 <!-- Contact bar -->
 <div style="border-bottom:1px solid var(--rule); padding:0.85rem 0; background:var(--bg);">
   <div class="container" style="display:flex;gap:1.6rem;flex-wrap:wrap;align-items:center;">
-    <a href="mailto:kimgina@seas.upenn.edu" style="display:flex;align-items:center;gap:0.45rem;font-size:0.84rem;color:var(--ink-soft);text-decoration:none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink-soft)'">
+    <a href="mailto:kimj74@chop.edu" style="display:flex;align-items:center;gap:0.45rem;font-size:0.84rem;color:var(--ink-soft);text-decoration:none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink-soft)'">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-      kimgina@seas.upenn.edu
+      kimj74@chop.edu
+    </a>
+    <a href="https://github.com/kimjina-de" target="_blank" style="display:flex;align-items:center;gap:0.45rem;font-size:0.84rem;color:var(--ink-soft);text-decoration:none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink-soft)'">
+      <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      GitHub
     </a>
     <a href="https://www.linkedin.com/in/jinakim-71234b252" target="_blank" style="display:flex;align-items:center;gap:0.45rem;font-size:0.84rem;color:var(--ink-soft);text-decoration:none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink-soft)'">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
@@ -499,69 +509,58 @@
   </div>
 </div>
 
+<!-- Research Interests -->
+<section id="research">
+  <div class="container">
+    <p class="section-label">Research Interests</p>
+    <ul class="ri-list">
+      <li><span class="ri-head">Spatial Omics</span> &mdash; Computational methods for cell-level spatial transcriptomics and multiplexed imaging data.</li>
+      <li><span class="ri-head">Tumor Microenvironment</span> &mdash; How cellular neighborhoods and cell&ndash;cell interactions shape tumor progression and treatment response.</li>
+      <li><span class="ri-head">3D Tissue Analysis</span> &mdash; Cell segmentation, classification, and reconstruction across serial tissue sections.</li>
+      <li><span class="ri-head">Statistical &amp; ML Methods</span> &mdash; Robust statistical and machine learning methods for heterogeneous biomedical data.</li>
+    </ul>
+  </div>
+</section>
+
 <!-- About -->
 <section id="about">
   <div class="container">
     <p class="section-label">About</p>
     <div class="about-text">
       <p>
-        I am a <strong>biomedical data scientist and ML engineer</strong> with a track record of shipping models that work in the real world — not just on benchmarks. I'm currently an MS student in Bioengineering at <strong>Penn</strong>, where I build clinical AI on EHR databases and contribute to computational pathology research. I am supported by the <strong>Kwanjeong Foundation Scholarship</strong>.
+        I study how the spatial organization of cells in tissue relates to disease. I am currently a researcher in Dr. Kai Tan&rsquo;s lab at CHOP and Penn, working on 3D cell segmentation and classification for serial-section spatial omics data.
       </p>
       <p>
-        My industry background is at <strong>LG Energy Solution</strong>, where I spent two years designing and deploying data pipelines and predictive models at scale — including a battery stress scoring system and a preprocessing pipeline adopted across the organization. I know what it takes to move from a Jupyter notebook to a production environment.
+        My path has moved from patients to tissues to cells. At Korea University, I analyzed nationwide clinical and survey data in women&rsquo;s health. In Dr. Zhi Huang&rsquo;s lab at Penn, I worked on NuClass, a vision&ndash;language model for nuclei classification in pathology images (CVPR 2025 workshop), cell-level spatial transcriptomics analysis, and clinical prediction from EHR data.
       </p>
       <p>
-        My research background spans <strong>EHR analysis, time-series modeling, NLP, and medical imaging</strong>. I've worked on ICU readmission prediction, women's health epidemiology using nationwide cohort data, and a vision-language model for digital pathology. I'm drawn to problems where messy, real-world biomedical data can be shaped into something clinically meaningful.
-      </p>
-      <p>
-        I hold a BS in Statistics from <strong>Korea University</strong> and have filed two patents in battery health monitoring. I'm fluent in Korean and English, and conversational in German.
+        I hold an MS in Bioengineering from the University of Pennsylvania, where I was supported by the Kwanjeong Foundation Scholarship, and a BS in Statistics from Korea University. Before graduate school, I spent two years as a data scientist and ML engineer at LG Energy Solution.
       </p>
     </div>
   </div>
 </section>
 
-<!-- Experience -->
-<section id="experience">
+<!-- Education -->
+<section id="education">
   <div class="container">
-    <p class="section-label">Experience</p>
+    <p class="section-label">Education</p>
     <div class="exp-list">
-
       <div class="exp-item">
         <div class="exp-header">
-          <span class="exp-org">Zhi Huang Lab, University of Pennsylvania</span>
-          <span class="exp-date">Mar 2025 – Present</span>
+          <span class="exp-org">University of Pennsylvania</span>
+          <span class="exp-date">Jan 2025 – May 2026</span>
         </div>
-        <div class="exp-role">Graduate Researcher</div>
-        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Building clinical AI on EHR databases and contributing to vision-language models for computational pathology in the Huang Lab.</p>
+        <div class="exp-role">MS in Bioengineering</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Kwanjeong Foundation Scholar. Coursework in computational biology, deep learning for biomedical data, machine learning for time-series data, and biomedical imaging.</p>
       </div>
-
       <div class="exp-item">
         <div class="exp-header">
-          <span class="exp-org">LG Energy Solution</span>
-          <span class="exp-date">Dec 2022 – Dec 2024</span>
+          <span class="exp-org">Korea University</span>
+          <span class="exp-date">Mar 2018 – Aug 2022</span>
         </div>
-        <div class="exp-role">Data Scientist & ML Engineer</div>
-        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Designed and deployed production ML pipelines and predictive models for battery health monitoring, including a stress scoring system and an org-wide preprocessing pipeline; filed two patents.</p>
+        <div class="exp-role">BS in Statistics</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Coursework in biomedical data science, machine learning theory, statistical mathematics, and probability and statistical inference.</p>
       </div>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-org">LG Academy, Data Transformation Department</span>
-          <span class="exp-date">Apr 2022 – Dec 2022</span>
-        </div>
-        <div class="exp-role">Research Intern</div>
-        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Developed a BERT-based sentiment analysis system for 200k+ course feedback texts, launched on the official company website and awarded 2nd prize at the LG Awards Conference.</p>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-org">Institute of Data Science, Korea University</span>
-          <span class="exp-date">Nov 2021 – Oct 2022</span>
-        </div>
-        <div class="exp-role">Undergraduate Researcher</div>
-        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Analyzed PCOS/Endometriosis comorbidity patterns via PheWAS on nationwide EHR data, collaborating with the OB/GYN department and building preprocessing pipelines in Python and R.</p>
-      </div>
-
     </div>
   </div>
 </section>
@@ -569,7 +568,7 @@
 <!-- Publications -->
 <section id="publications">
   <div class="container">
-    <p class="section-label">Publications & Presentations</p>
+    <p class="section-label">Publications &amp; Presentations</p>
     <ul class="pub-list">
 
       <li class="pub-item">
@@ -578,26 +577,29 @@
         <div class="pub-meta">
           <span class="pub-tag">Poster · CVPR 2025</span>
           <span>MMFM-BIOMED Workshop, Jun 2025</span>
-          <a class="icon-link" href="https://drive.google.com/file/d/1Uu_UMu4Ln6vHMbOc410rkNugxy8J1ciq/view?usp=sharing" target="_blank" title="View paper (Google Drive)">
-            <!-- Google Drive icon -->
-            <svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/></svg>
-          </a>
+          <a class="icon-link" href="https://drive.google.com/file/d/1Uu_UMu4Ln6vHMbOc410rkNugxy8J1ciq/view?usp=sharing" target="_blank" title="View paper (Google Drive)"><svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/></svg></a>
         </div>
       </li>
 
       <li class="pub-item">
-        <p class="pub-authors">HG. Jeong, K. Ryu, <strong>J. Kim</strong>, et al.</p>
+        <p class="pub-authors">H.G. Jeong, M. Jeon, K.-J. Ryu, <strong>J. Kim</strong>, et al.</p>
         <p class="pub-title">Similar but Distinct Comorbidity Patterns Between Polycystic Ovary Syndrome and Endometriosis in Korean Women: A Nationwide Cohort Study</p>
         <div class="pub-meta">
           <span class="pub-tag">Journal</span>
-          <span>Journal of Korean Medical Science, 39(44), Sep 2024</span>
-          <a class="icon-link" href="https://doi.org/10.3346/jkms.2024.39.e284" target="_blank" title="DOI: 10.3346/jkms.2024.39.e284">
-            <!-- DOI / link icon -->
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
-          </a>
-          <a class="icon-link" href="https://drive.google.com/file/d/1NLRcv9ohtruYgUH8pHUY0kozKTf52pob/view?usp=sharing" target="_blank" title="View PDF (Google Drive)">
-            <svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/></svg>
-          </a>
+          <span>Journal of Korean Medical Science, 39(44), 2024</span>
+          <a class="icon-link" href="https://doi.org/10.3346/jkms.2024.39.e284" target="_blank" title="DOI: 10.3346/jkms.2024.39.e284"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></a>
+          <a class="icon-link" href="https://drive.google.com/file/d/1NLRcv9ohtruYgUH8pHUY0kozKTf52pob/view?usp=sharing" target="_blank" title="View PDF (Google Drive)"><svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/></svg></a>
+        </div>
+      </li>
+
+      <li class="pub-item">
+        <p class="pub-authors">Y.Y. Joo<sup>†</sup>, <strong>J. Kim</strong><sup>†</sup>, et al. &nbsp;(<sup>†</sup>equal contribution)</p>
+        <p class="pub-title">Misperception of body weight and associated socioeconomic and health-related factors among Korean female adults: A nationwide population-based study</p>
+        <div class="pub-meta">
+          <span class="pub-tag">Journal</span>
+          <span>Frontiers in Endocrinology, 13, Dec 2022</span>
+          <a class="icon-link" href="https://doi.org/10.3389/fendo.2022.1007129" target="_blank" title="DOI: 10.3389/fendo.2022.1007129"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></a>
+          <a class="icon-link" href="https://drive.google.com/file/d/171t2SrkN6wF84z5FJ8IJRC9kD4L_vde_/view?usp=sharing" target="_blank" title="View PDF (Google Drive)"><svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/></svg></a>
         </div>
       </li>
 
@@ -611,25 +613,10 @@
       </li>
 
       <li class="pub-item">
-        <p class="pub-authors">Y. Joo, <strong>J. Kim</strong>, et al.</p>
-        <p class="pub-title">Misperception of self-body image and associated socioeconomic and health-related factors among Korean female adults: a nationwide longitudinal population study</p>
-        <div class="pub-meta">
-          <span class="pub-tag">Journal</span>
-          <span>Frontiers in Endocrinology, 13, Dec 2022</span>
-          <a class="icon-link" href="https://doi.org/10.3389/fendo.2022.1007129" target="_blank" title="DOI: 10.3389/fendo.2022.1007129">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
-          </a>
-          <a class="icon-link" href="https://drive.google.com/file/d/171t2SrkN6wF84z5FJ8IJRC9kD4L_vde_/view?usp=sharing" target="_blank" title="View PDF (Google Drive)">
-            <svg viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg"><path d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/><path d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/><path d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/><path d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/><path d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/><path d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/></svg>
-          </a>
-        </div>
-      </li>
-
-      <li class="pub-item">
         <p class="pub-authors"><strong>J. Kim</strong>, Z. Huang, et al.</p>
-        <p class="pub-title">Biomarker discovery and Intervention Scenario Simulation Framework on Liver Failure Cohort with EHR Database</p>
+        <p class="pub-title">Biomarker Discovery and Intervention Scenario Simulation Framework for Liver Failure Cohorts using EHR Databases</p>
         <div class="pub-meta">
-          <span class="pub-tag ongoing">Ongoing</span>
+          <span class="pub-tag ongoing">In preparation</span>
         </div>
       </li>
 
@@ -637,10 +624,59 @@
   </div>
 </section>
 
+<!-- Experience -->
+<section id="experience">
+  <div class="container">
+    <p class="section-label">Research &amp; Professional Experience</p>
+    <div class="exp-list">
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-org">Kai Tan Lab, Children&rsquo;s Hospital of Philadelphia &amp; University of Pennsylvania</span>
+          <span class="exp-date">Oct 2026 – Present</span>
+        </div>
+        <div class="exp-role">Researcher (PI: Dr. Kai Tan)</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Contributing to CelloType-3D, a 3D cell segmentation and classification framework for serial-section spatial omics data.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-org">Zhi Huang Lab, University of Pennsylvania</span>
+          <span class="exp-date">Feb 2025 – Feb 2026</span>
+        </div>
+        <div class="exp-role">Graduate Researcher (PI: Dr. Zhi Huang)</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Developed NuClass, a vision–language model for zero-shot nuclei classification trained on 8.3M nuclei patches from 11 datasets (CVPR 2025 workshop); built a cell-level spatial transcriptomics pipeline for Visium HD (cell segmentation, assigning expression to cells, spatial niche identification); developed clinical prediction models on MIMIC-IV EHR data.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-org">Institute of Data Science, Korea University</span>
+          <span class="exp-date">Nov 2021 – Oct 2022</span>
+        </div>
+        <div class="exp-role">Undergraduate Researcher (PI: Dr. Yoonjung Yoonie Joo)</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Performed a phenome-wide comorbidity analysis of PCOS and endometriosis in a nationwide insurance claims cohort of 157,662 women (JKMS 2024); co-first author on a study of body-weight misperception in 22,121 women using national survey data (Frontiers in Endocrinology 2022).</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-org">LG Energy Solution</span>
+          <span class="exp-date">Dec 2022 – Dec 2024</span>
+        </div>
+        <div class="exp-role">Data Scientist &amp; ML Engineer</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Designed and deployed production ML pipelines and predictive models for battery health monitoring, including a stress scoring system and an organization-wide preprocessing pipeline; two filed patents.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-org">LG Academy, Data Transformation Department</span>
+          <span class="exp-date">Apr 2022 – Dec 2022</span>
+        </div>
+        <div class="exp-role">Research Intern</div>
+        <p style="font-size:0.88rem;color:var(--ink-soft);margin-top:0.3rem;line-height:1.6;">Developed a BERT-based sentiment analysis system for 200k+ course feedback texts, launched on the company website and awarded 2nd prize at the LG Awards Conference.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- Projects -->
 <section id="projects">
   <div class="container">
-    <p class="section-label">Projects</p>
+    <p class="section-label">Selected Projects</p>
     <ul class="pub-list">
 
       <li class="pub-item">
@@ -649,22 +685,38 @@
         <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Integrates domain knowledge into a vision–language model to enable label-efficient, interpretable cell type classification in routine pathology images.</p>
         <div class="pub-meta">
           <span class="pub-tag">VLM · Pathology · Cell Typing</span>
-          <a class="icon-link" href="https://github.com/zhihuanglab/TissueLab.git" target="_blank" title="GitHub Repository">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
+          <a class="icon-link" href="https://github.com/zhihuanglab/TissueLab.git" target="_blank" title="GitHub Repository"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+        </div>
+      </li>
+
+      <li class="pub-item">
+        <p class="pub-authors"><strong>J. Kim</strong>, et al.</p>
+        <p class="pub-title">3D Medical Image Segmentation and Deformable Registration</p>
+        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">3D volumetric segmentation with nnU-Net (Dice = 0.87) and deformable registration to align volumes across subjects &mdash; the same core problems of 3D segmentation and cross-image alignment that arise in serial-section tissue reconstruction.</p>
+        <div class="pub-meta">
+          <span class="pub-tag">nnU-Net · 3D Segmentation · Registration</span>
+          <a class="icon-link" href="https://github.com/kimjina-de/Biomedical_Image_Analysis.git" target="_blank" title="GitHub Repository"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
         </div>
       </li>
 
       <li class="pub-item">
         <p class="pub-authors">K. Katti, <strong>J. Kim</strong>, H. Sim, V. Yentrapragada</p>
-        <p class="pub-title">Neural Dynamical Systems for Chaotic Function Prediction, Human Activity Recognition, and Keyword Spotting</p>
-        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Proposes oscillator–integrator architectures (AH, BP, UH) as structured alternatives to LSTMs and ESNs for long-horizon prediction of chaotic and quasi-periodic signals.</p>
+        <p class="pub-title">Neural ODE Models for Continuous-Time Dynamics</p>
+        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Oscillator–integrator neural ODE architectures as structured alternatives to LSTMs and ESNs for chaotic function prediction, human activity recognition, and keyword spotting.</p>
         <div class="pub-meta">
           <span>ESE 538: ML for Time-Series Data, UPenn, Oct 2025</span>
           <span class="pub-tag">Neural ODE · LSTM · ESN · TCN</span>
-          <a class="icon-link" href="files/Neural_Dynamical_Systems.pdf" target="_blank" title="View PDF">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8.5 7.5c0 .83-.67 1.5-1.5 1.5H9v2H7.5V7H10c.83 0 1.5.67 1.5 1.5v1zm5 2c0 .83-.67 1.5-1.5 1.5h-2.5V7H15c.83 0 1.5.67 1.5 1.5v3zm4-3H19v1h1.5V11H19v2h-1.5V7h3v1.5zM9 9.5h1v-1H9v1zM4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm10 5.5h1v-3h-1v3z"/></svg>
-          </a>
+          <a class="icon-link" href="files/Neural_Dynamical_Systems.pdf" target="_blank" title="View PDF"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8.5 7.5c0 .83-.67 1.5-1.5 1.5H9v2H7.5V7H10c.83 0 1.5.67 1.5 1.5v1zm5 2c0 .83-.67 1.5-1.5 1.5h-2.5V7H15c.83 0 1.5.67 1.5 1.5v3zm4-3H19v1h1.5V11H19v2h-1.5V7h3v1.5zM9 9.5h1v-1H9v1zM4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm10 5.5h1v-3h-1v3z"/></svg></a>
+        </div>
+      </li>
+
+      <li class="pub-item">
+        <p class="pub-authors"><strong>J. Kim</strong>, et al.</p>
+        <p class="pub-title">Multichannel ECoG Time-Series Decoding</p>
+        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Decoded continuous finger movements from multichannel intracranial ECoG recordings with time–frequency features and PyTorch / XGBoost models (Pearson r = 0.48); course award at UPenn.</p>
+        <div class="pub-meta">
+          <span class="pub-tag">PyTorch · ECoG · Time Series</span>
+          <a class="icon-link" href="https://github.com/kimjina-de/Brain_Computer_Interfaces.git" target="_blank" title="GitHub Repository"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
         </div>
       </li>
 
@@ -679,37 +731,11 @@
 
       <li class="pub-item">
         <p class="pub-authors"><strong>J. Kim</strong>, et al.</p>
-        <p class="pub-title">Brain MRI Segmentation using nnU-Net</p>
-        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Trained an end-to-end nnU-Net on a custom brain MRI dataset, achieving strong segmentation across cortical and subcortical structures.</p>
-        <div class="pub-meta">
-          <span class="pub-tag">nnU-Net · MRI · Segmentation</span>
-          <a class="icon-link" href="https://github.com/kimjina-de/Biomedical_Image_Analysis.git" target="_blank" title="GitHub Repository">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
-        </div>
-      </li>
-
-      <li class="pub-item">
-        <p class="pub-authors"><strong>J. Kim</strong>, et al.</p>
-        <p class="pub-title">Finger Movement Prediction from ECoG Signals (BCI)</p>
-        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Decoded multi-finger movements from intracranial ECoG recordings using custom PyTorch networks with temporal feature extraction.</p>
-        <div class="pub-meta">
-          <span class="pub-tag">PyTorch · ECoG · BCI</span>
-          <a class="icon-link" href="https://github.com/kimjina-de/Brain_Computer_Interfaces.git" target="_blank" title="GitHub Repository">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
-        </div>
-      </li>
-
-      <li class="pub-item">
-        <p class="pub-authors"><strong>J. Kim</strong>, et al.</p>
         <p class="pub-title">FSRDC Research — External Census Project</p>
         <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">Statistical analysis of U.S. Census microdata via FSRDC.</p>
         <div class="pub-meta">
-          <span class="pub-tag">Statistics · Census Data · Research</span>
-          <a class="icon-link" href="https://github.com/kimjina-de/FSRDC-research-external-census-project.git" target="_blank" title="GitHub Repository">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
+          <span class="pub-tag">Statistics · Census Data</span>
+          <a class="icon-link" href="https://github.com/kimjina-de/FSRDC-research-external-census-project.git" target="_blank" title="GitHub Repository"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
         </div>
       </li>
 
@@ -720,16 +746,14 @@
         <div class="pub-meta">
           <span class="pub-tag" style="background:#fff3e0;border-color:#ffcc80;color:#b35c00;">🥇 1st Prize</span>
           <span class="pub-tag">YOLOv4 · Object Detection · Real-time</span>
-          <a class="icon-link" href="https://youtu.be/m_1cNQ-Va90" target="_blank" title="Watch demo on YouTube">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          </a>
+          <a class="icon-link" href="https://youtu.be/m_1cNQ-Va90" target="_blank" title="Watch demo on YouTube"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
       </li>
 
       <li class="pub-item">
         <p class="pub-authors"><strong>J. Kim</strong>, et al.</p>
         <p class="pub-title">Vehicle Image Classification — Data Creator Camp Hackathon</p>
-        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">VGG-based model with kernel-filter augmentation for fine-grained vehicle classification; hosted literature review sessions to prepare the team.</p>
+        <p style="font-size:0.86rem;color:var(--ink-soft);margin:0.2rem 0 0.1rem;line-height:1.5;">VGG-based model with kernel-filter augmentation for fine-grained vehicle classification.</p>
         <div class="pub-meta">
           <span class="pub-tag" style="background:#fff3e0;border-color:#ffcc80;color:#b35c00;">🥇 1st Prize</span>
           <span class="pub-tag">VGG · Image Classification · CV</span>
@@ -740,55 +764,52 @@
   </div>
 </section>
 
-<!-- Publications -->
+<!-- Skills -->
 <section id="skills">
   <div class="container">
     <p class="section-label">Skills</p>
     <div class="skills-grid">
       <div class="skill-row">
-        <span class="skill-label">Languages</span>
-        <div class="skill-tags">
-          <span class="skill-tag">Korean — Native</span>
-          <span class="skill-tag">English — Advanced</span>
-          <span class="skill-tag">German — Intermediate</span>
-        </div>
-      </div>
-      <div class="skill-row">
         <span class="skill-label">Programming</span>
         <div class="skill-tags">
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">R</span>
-          <span class="skill-tag">SQL</span>
-          <span class="skill-tag">MATLAB</span>
+          <span class="skill-tag">Python</span><span class="skill-tag">R</span><span class="skill-tag">SQL</span><span class="skill-tag">MATLAB</span>
         </div>
       </div>
       <div class="skill-row">
         <span class="skill-label">ML / DL</span>
         <div class="skill-tags">
-          <span class="skill-tag">PyTorch</span>
-          <span class="skill-tag">Hugging Face</span>
-          <span class="skill-tag">XGBoost</span>
-          <span class="skill-tag">scikit-learn</span>
-          <span class="skill-tag">OpenCV</span>
+          <span class="skill-tag">PyTorch</span><span class="skill-tag">Hugging Face</span><span class="skill-tag">XGBoost</span><span class="skill-tag">scikit-learn</span><span class="skill-tag">OpenCV</span>
         </div>
       </div>
       <div class="skill-row">
-        <span class="skill-label">Tools</span>
+        <span class="skill-label">Statistics</span>
         <div class="skill-tags">
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">Weights & Biases</span>
-          <span class="skill-tag">Jupyter</span>
+          <span class="skill-tag">Multiple testing correction</span><span class="skill-tag">Survey-weighted regression</span><span class="skill-tag">Survival analysis</span><span class="skill-tag">Bayesian methods</span>
         </div>
       </div>
       <div class="skill-row">
         <span class="skill-label">Data</span>
         <div class="skill-tags">
-          <span class="skill-tag">EHR / MIMIC-IV</span>
-          <span class="skill-tag">Time-series</span>
-          <span class="skill-tag">Medical Imaging</span>
-          <span class="skill-tag">NLP</span>
+          <span class="skill-tag">Spatial transcriptomics</span><span class="skill-tag">Pathology images</span><span class="skill-tag">EHR / MIMIC-IV</span><span class="skill-tag">Medical imaging</span><span class="skill-tag">Time series</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Tools</span>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span><span class="skill-tag">Weights &amp; Biases</span><span class="skill-tag">Jupyter</span>
+        </div>
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Languages</span>
+        <div class="skill-tags">
+          <span class="skill-tag">Korean — Native</span><span class="skill-tag">English — Fluent</span><span class="skill-tag">German — Intermediate</span>
         </div>
       </div>
     </div>
   </div>
-</sect
+</section>
+
+<footer>&copy; 2026 Jina Kim</footer>
+
+</body>
+</html>
